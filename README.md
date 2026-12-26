@@ -5,7 +5,9 @@ An n8n workflow that drafts replies to bulk order enquiries for a glassware busi
 <img width="1920" height="1080" alt="Screenshot 2026-12-26 at 7 24 55 PM" src="https://github.com/user-attachments/assets/a83ac66d-603e-4f97-8389-bce90f83c84d" />
 
 ## Demo
-https://github.com/user-attachments/assets/4926bc9d-019d-443c-b649-5c03b634b760
+https://github.com/user-attachments/assets/308c49c0-9900-48d1-bed9-b67d7bc09def
+
+
 
 
 ## How it works
