@@ -4,6 +4,9 @@ An n8n workflow that drafts replies to bulk order enquiries for a glassware busi
 
 <img width="1920" height="1080" alt="Screenshot 2026-12-26 at 7 24 55 PM" src="https://github.com/user-attachments/assets/e3d65528-0c9d-4131-999d-ef0086623aef" />
 
+## Demo
+
+
 ## How it works
 1. A customer submits the enquiry form.
 2. The enquiry is saved to Google Sheets.
